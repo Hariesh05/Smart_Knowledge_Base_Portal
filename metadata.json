@@ -1,0 +1,7 @@
+{
+  "name": "Smart Knowledge Base Portal",
+  "description": "A robust, role-based knowledge management system featuring Google OAuth simulation, article CRUD operations, and category management for teams.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
